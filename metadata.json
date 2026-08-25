@@ -1,0 +1,10 @@
+{
+  "name": "Remix Desembre Art Director Studio - Bản Thành phần",
+  "description": "A high-end marketing tool for the Desembre brand, helping you generate professional product image prompts and marketing copy with a minimalist, clean aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
